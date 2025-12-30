@@ -1,0 +1,59 @@
+# 敏感配置文件
+settings.py
+
+# Python相关
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE相关
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统相关
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
+test_workspace/
+temp/
+tmp/
+
+# 日志文件
+*.log
+
+# 备份文件
+*.bak
+*.backup
+
+# Redis配置文件（如果存在）
+redis_auto.conf
+
+# 测试文件
+test_*.py
+*_test.py
+end_to_end_test*.py
+verify_*.py
+mock_*.py
