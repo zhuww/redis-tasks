@@ -1,0 +1,17 @@
+# Flask Web框架
+Flask==2.3.3
+
+# Redis客户端和队列管理
+redis==4.6.0
+rq==1.15.1
+
+# 工具库
+python-dotenv==1.0.0
+
+# 可选：用于开发和测试
+pytest==7.4.3
+pytest-cov==4.1.0
+mock==5.1.0
+
+# 可选：用于生产环境部署
+gunicorn==21.2.0
